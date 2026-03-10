@@ -1,1 +1,1 @@
-Hello, Pretty!
+Hello, Hexlet! How are you?
